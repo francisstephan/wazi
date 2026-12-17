@@ -36,7 +36,6 @@ pub fn connectwhzform() -> Result<(), JsValue> {
             .dyn_into::<HtmlInputElement>()
             .unwrap();
         if !input.check_validity() {
-            // performs the Html checks included in the form (line 94 hereabove)
             input.report_validity();
             return;
         }
